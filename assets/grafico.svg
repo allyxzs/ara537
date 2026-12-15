@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="274" viewBox="0 0 720 274">
+<rect width="720" height="100%" fill="#171114"/>
+<text x="24" y="34" font-family="Georgia,serif" font-size="20" fill="#f3e2c7">ARA 537 Cinema — minutos restantes por gênero (demo)</text>
+<text x="24" y="71" font-family="monospace" font-size="13" fill="#f3e2c7">drama</text>
+<rect x="150" y="56" width="460" height="20" rx="3" fill="#b3232a"/>
+<text x="618" y="71" font-family="monospace" font-size="13" fill="#f3e2c7">277 min (4h37)</text>
+<text x="24" y="105" font-family="monospace" font-size="13" fill="#f3e2c7">ficção</text>
+<rect x="150" y="90" width="448" height="20" rx="3" fill="#e8a33d"/>
+<text x="606" y="105" font-family="monospace" font-size="13" fill="#f3e2c7">270 min (4h30)</text>
+<text x="24" y="139" font-family="monospace" font-size="13" fill="#f3e2c7">faroeste</text>
+<rect x="150" y="124" width="182" height="20" rx="3" fill="#2e6f8e"/>
+<text x="340" y="139" font-family="monospace" font-size="13" fill="#f3e2c7">110 min (1h50)</text>
+<text x="24" y="173" font-family="monospace" font-size="13" fill="#f3e2c7">romance</text>
+<rect x="150" y="158" width="177" height="20" rx="3" fill="#5b8c5a"/>
+<text x="335" y="173" font-family="monospace" font-size="13" fill="#f3e2c7">107 min (1h47)</text>
+<text x="24" y="207" font-family="monospace" font-size="13" fill="#f3e2c7">comédia</text>
+<rect x="150" y="192" width="162" height="20" rx="3" fill="#7a4a8c"/>
+<text x="320" y="207" font-family="monospace" font-size="13" fill="#f3e2c7">98 min (1h38)</text>
+<text x="24" y="241" font-family="monospace" font-size="13" fill="#f3e2c7">animação</text>
+<rect x="150" y="226" width="157" height="20" rx="3" fill="#c96f2e"/>
+<text x="315" y="241" font-family="monospace" font-size="13" fill="#f3e2c7">95 min (1h35)</text>
+</svg>
