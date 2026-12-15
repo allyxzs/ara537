@@ -1,0 +1,12 @@
+[
+  {"titulo":"Noite Sem Lua","tipo":"filme","ano":2021,"genero":"drama","duracaoMin":118,"nota":9.0,"status":"assistido"},
+  {"titulo":"Cidade de Vidro","tipo":"filme","ano":2019,"genero":"ficção","duracaoMin":132,"nota":8.5,"status":"assistido"},
+  {"titulo":"O Último Trem","tipo":"filme","ano":2023,"genero":"drama","duracaoMin":104,"nota":8.0,"status":"assistido"},
+  {"titulo":"Maré Alta","tipo":"serie","ano":2022,"genero":"drama","duracaoMin":52,"nota":9.2,"status":"assistindo","episodios":8,"assistidos":5},
+  {"titulo":"Robôs do Quintal","tipo":"filme","ano":2020,"genero":"animação","duracaoMin":95,"nota":8.8,"status":"quero"},
+  {"titulo":"Sinfonia em Ré","tipo":"filme","ano":2018,"genero":"drama","duracaoMin":121,"nota":9.4,"status":"quero"},
+  {"titulo":"Órbita Baixa","tipo":"serie","ano":2024,"genero":"ficção","duracaoMin":45,"nota":8.9,"status":"quero","episodios":6,"assistidos":0},
+  {"titulo":"Risada Contida","tipo":"filme","ano":2022,"genero":"comédia","duracaoMin":98,"nota":7.6,"status":"quero"},
+  {"titulo":"Faroeste de Papel","tipo":"filme","ano":2017,"genero":"faroeste","duracaoMin":110,"nota":8.2,"status":"quero"},
+  {"titulo":"Cartas ao Vento","tipo":"filme","ano":2023,"genero":"romance","duracaoMin":107,"nota":7.9,"status":"quero"}
+]
